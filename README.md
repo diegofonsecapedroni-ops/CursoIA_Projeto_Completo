@@ -1,11 +1,19 @@
 🏛️ 1. Identificação da Equipe
+
 Nome da Equipe:Course IA Gnerator
+
 **Nome dos Integrantes e Períodos:
+
 Daniel Reis - 5° período Eng Software;
+
 Diego Fonseca - 5° período Eng Software;
+
 Yury Mendonça - 5° período Eng Software;
+
 Link do Repositório (GitHub/GitLab):
+
 Link do Rascunho/Design (Figma/Lovable/Excalidraw):
+
 💡 2. O Problema e a Proposta de Valor (O Coração da Ideia)
 2.1. Qual problema real e específico vocês estão resolvendo?
 **Descrição:**Estamos resolvendo a dificuldade que alunos e professores enfrentam para encontrar conteúdos acessíveis e de qualidade para apoio às matérias da faculdade. Muitos estudantes não conseguem investir em cursos caros ou encontrar materiais confiáveis facilmente. Nossa solução busca facilitar o aprendizado e a fixação dos conteúdos de forma prática e acessível.
